@@ -1,0 +1,21 @@
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Datasets and heavy binary files (optional, depending on if you want to upload them)
+# data/
+
+# Outputs/Plots
+plot.png
+src/*_output.png
+
+# IDE / Editor configuration folders
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
